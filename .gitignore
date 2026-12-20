@@ -1,6 +1,17 @@
-venv/
+# Python
 __pycache__/
-*.pyc
-*.pdf
+*.py[cod]
+venv/
+.venv/
+
+# Secrets
 .env
 .streamlit/secrets.toml
+
+# Uploaded resumes — never commit personal documents
+*.pdf
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
