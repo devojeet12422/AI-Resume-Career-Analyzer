@@ -4,7 +4,9 @@
 
 A Streamlit web app that analyses a PDF resume, scores its ATS compatibility and quality, detects the skills it contains, matches them against 9 career profiles, and builds a personalised learning roadmap for the gaps.
 
-▶️ **Live demo:** [ai-resume-career-analyzer.streamlit.app](https://ai-resume-career-analyzer-ntqusxyc44mjqcz7kmjycm.streamlit.app/)
+▶️ **Live demo (no sign-in):** [devojeet12422.github.io/resume-analyzer.html](https://devojeet12422.github.io/resume-analyzer.html) — paste resume text, get ATS score, career matches and roadmap. Your resume never leaves your browser.
+
+🖥️ **Full Streamlit app (PDF upload):** [ai-resume-career-analyzer.streamlit.app](https://ai-resume-career-analyzer-ntqusxyc44mjqcz7kmjycm.streamlit.app/)
 
 Built by [Devojeet Dey](https://github.com/devojeet12422) · [Portfolio](https://devojeet12422.github.io/)
 
